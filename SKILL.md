@@ -7,6 +7,13 @@ description: Use when designing a GitHub repository change with the user and rec
 
 During design, clarify unresolved user decisions and record settled intent, requirements, and design in the draft PR as they emerge. Program code is outside this workflow.
 
+## 呼び出し経路
+
+| 大分類 | 詳細分類 |
+| --- | --- |
+| 要件 | 対話で変更要件を詰めて設計PRに記録する |
+| 設計 | 対話で変更を設計して設計PRに記録する |
+
 ## Target
 
 The user specifies the target repository and target branch.
